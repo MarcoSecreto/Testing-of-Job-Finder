@@ -1,0 +1,7 @@
+C:\Users\25-0056c\source\repos\Testing of Job Finder\Testing of Job Finder\bin\Debug\Testing of Job Finder.exe.config
+C:\Users\25-0056c\source\repos\Testing of Job Finder\Testing of Job Finder\bin\Debug\Testing of Job Finder.exe
+C:\Users\25-0056c\source\repos\Testing of Job Finder\Testing of Job Finder\bin\Debug\Testing of Job Finder.pdb
+C:\Users\25-0056c\source\repos\Testing of Job Finder\Testing of Job Finder\obj\Debug\Testing of Job Finder.csproj.AssemblyReference.cache
+C:\Users\25-0056c\source\repos\Testing of Job Finder\Testing of Job Finder\obj\Debug\Testing of Job Finder.csproj.CoreCompileInputs.cache
+C:\Users\25-0056c\source\repos\Testing of Job Finder\Testing of Job Finder\obj\Debug\Testing of Job Finder.exe
+C:\Users\25-0056c\source\repos\Testing of Job Finder\Testing of Job Finder\obj\Debug\Testing of Job Finder.pdb

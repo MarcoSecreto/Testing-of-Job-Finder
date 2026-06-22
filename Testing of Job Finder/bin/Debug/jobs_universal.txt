@@ -1,0 +1,4 @@
+JOB472|Need help cleaning my yard|Quezon|300|aldin|None|AVAILABLE|N/A
+JOB958|Rezdee need help with computer|Las Pinas|09|reni|None|AVAILABLE|N/A
+JOB673|Shan needs help with school|Las Pinas|10000|shan|None|AVAILABLE|N/A
+JOB957|Need help with my database|Paranaque|17000|aldin|None|AVAILABLE|N/A
